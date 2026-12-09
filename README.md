@@ -12,7 +12,6 @@ scripts/netmiko/     SSH-to-artifact pipelines + a custom MCP server
 scripts/powershell/  network evidence collection on Windows endpoints
 incident-response/   comms templates for "the network is down"
 getting-started/     lab and Python environment setup, from scratch
-runbooks/            reserved: Pre-check / Action / Post-check / Rollback
 ```
 
 ---
@@ -74,10 +73,6 @@ Communication and evidence artifacts for the moment a ticket comes in saying "th
 Step-by-step setup guides for the tools used in this repo. Aimed at engineers spinning up a working lab and Python environment from scratch.
 
 - WSL2, Python 3, Netmiko, VMware Workstation Pro, CML Free.
-
-### runbooks
-
-Reserved for written runbooks that follow a Pre-check, Action, Post-check, Rollback structure. (Stub. First entries arrive with the Senior Engineer OS series.)
 
 ---
 
