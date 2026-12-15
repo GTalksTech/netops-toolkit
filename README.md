@@ -105,6 +105,7 @@ Everything in this repo maps to one of four pillars on the G Talks Tech channel:
 - Mailing list: [join.gtalkstech.com](https://join.gtalkstech.com) · free prompt pack + release emails when new artifacts ship
 - LinkedIn: [Garrett Masters](https://www.linkedin.com/in/garrett-masters-ba6234101/)
 - Instagram: [@gtalkstechofficial](https://www.instagram.com/gtalkstechofficial/)
+- TikTok: [@gtalkstechofficial](https://www.tiktok.com/@gtalkstechofficial)
 - X: [@gtalkstech](https://x.com/gtalkstech)
 - Email: garrett@gtalkstech.com
 
