@@ -5,6 +5,7 @@ Curated, tested AI prompt packs for network engineering work. Every prompt here 
 ## Available packs
 
 - [**The Network Engineer's AI Prompt Pack**](prompt-engineering-network-engineers/) -- 15 prompts across config generation, troubleshooting, documentation, compliance, and code generation. v1.0 (May 2026).
+- [**The 4-Step Framework for Using AI as a Network Engineer**](four-step-ai-framework/) -- where to start, in order: your company's AI and its policy, your real configs, your network's state, then ask it anything. Includes the first config review prompt. December 2026.
 
 ## Why these are here
 
