@@ -1,15 +1,15 @@
 # The Network Engineer's AI Prompt Pack
 
-**Version 1.0.1**
+**Version 1.1**
 **Released:** 2026-05-12
-**Updated:** 2026-05-14
+**Updated:** 2026-12-29
 **Author:** Garrett Masters, G Talks Tech
 **Website:** https://gtalkstech.com
 **Mailing list:** https://join.gtalkstech.com
 **GitHub:** https://github.com/GTalksTech/netops-toolkit/tree/main/ai-prompts/prompt-engineering-network-engineers
 **Companion video:** [Prompt Engineering for Network Engineers - 4 Rules and 15 Free Prompts](https://youtu.be/OEfeS8pyn_s)
 
-15 prompts I actually use for config generation, troubleshooting, documentation, ACL review, and compliance. Some are public-safe and work on free-tier AI. Most need enterprise-tier AI because they require real configs and live device output. Read the safety section before you paste anything.
+16 prompts I actually use for config generation, troubleshooting, documentation, ACL review, and compliance. Some are public-safe and work on free-tier AI. Most need enterprise-tier AI because they require real configs and live device output. Read the safety section before you paste anything.
 
 This is a living pack. I'll keep adding to it as I build prompts worth keeping, and I'm hoping the community helps shape what comes next. If you build a prompt you want added, email garrett@gtalkstech.com.
 
@@ -866,6 +866,45 @@ This prompt is largely vendor-neutral. Replace the "config sections" list in the
 
 ---
 
+## Prompt 16: Post-Quantum Readiness Check
+
+**Category:** Compliance and Audit
+**Safety:** Enterprise-only (uses real configs and show output)
+**When to use:** You want to know where your network still uses older encryption, which devices can do ML-KEM (the post-quantum key exchange), and what to fix first.
+
+### Before you run it
+
+- Take out your passwords and keys, and follow your company's AI policy.
+- Attach your configs plus `show version` output. The AI needs the exact model and software release.
+- Turn on web search, because step 2 reads the vendor's own pages.
+
+### The prompt
+
+```
+Is my network ready for post-quantum encryption? Go through every config and show output I attached.
+1. List every place they use cryptography: device, protocol, algorithm, key size, config line. Say "couldn't tell" if it isn't shown.
+2. For VPN, SSH and web admin, check the vendor's own pages: does my exact model and software release support ML-KEM (FIPS 203) for that use, which release adds it first, and is it planned? Give the link and the exact words.
+3. Tell me what to fix first and how. Start with traffic that crosses the internet and has to stay private for years.
+```
+
+This one skips the Role / Context / Constraint / Output format labels. It's written as a plain request so it's short enough to paste from a video description.
+
+### How it was tested
+
+One run with Claude and web search, on saved output from a made-up network of 40 devices (Cisco IOS XE and FortiGate). It found the VPNs, named what couldn't be checked and put the fixes in a sensible order. That's one run on one network, so check the list by hand and open the vendor links before you plan a change.
+
+### Vendor adaptation
+
+The prompt doesn't name a vendor, so there's nothing to swap. It has only been tested with Cisco IOS XE and FortiGate files. If your vendor's pages need a login, expect more "couldn't tell" answers.
+
+### Why this saves time
+
+Doing this by hand means opening every config, finding every VPN, then looking up every model and software version on the vendor's site. The prompt gives you a first draft of that list with links to check.
+
+If you use Claude Code, the [NetOps Skills plugin](https://github.com/GTalksTech/netops-skills) includes a skill that does this check from saved snapshots and writes a report.
+
+---
+
 # Category 5: Code Generation
 
 The three prompts in this category are public-safe. They produce structural code with no real device data inside, so they are appropriate to run on free-tier AI. You will substitute your own data inside the resulting scaffold separately, on a paid tier or directly in your editor.
@@ -1027,6 +1066,10 @@ Models trained primarily on older docs will hallucinate syntax for newly release
 
 # Changelog and Roadmap
 
+## v1.1 (2026-12-29)
+
+- Added Prompt 16, Post-Quantum Readiness Check (Compliance and Audit, Enterprise-only), from the video "Did AI Break Encryption? A Network Engineer Explains".
+
 ## v1.0.1 (2026-05-14)
 
 Post-release fix to Prompt 4 (OSPF Adjacency and MTU Triage).
@@ -1088,4 +1131,4 @@ If this pack saved you time, the most useful thing you can do is send it to one 
 
 ---
 
-*Version 1.0. Released 2026-05-05. Next update: August 2026.*
+*Version 1.1. Updated 2026-12-29.*

@@ -1,6 +1,6 @@
 # The Network Engineer's AI Prompt Pack
 
-15 prompts I actually use for network engineering work, organized into five categories and tested against real lab output before release.
+16 prompts I actually use for network engineering work, organized into five categories and tested against real lab output before release.
 
 > **Companion video:** [Prompt Engineering for Network Engineers - 4 Rules and 15 Free Prompts](https://youtu.be/OEfeS8pyn_s)
 >
@@ -14,14 +14,14 @@ The whole pack lives in that one file. Copy whichever prompt you need into your 
 
 ## What's in it
 
-Five categories, three prompts each.
+Five categories, three or four prompts each.
 
 | Category | Prompts |
 |---|---|
 | Configuration Generation | OSPF standardization, multi-vendor BGP peering, FortiGate IPSec VPN |
 | Troubleshooting | OSPF/MTU triage, BGP neighbor state, interface counter / microburst |
 | Documentation | Single-device audit runbook, draw.io topology from CDP, post-incident review |
-| Compliance and Audit | ACL shadowing/overlap, CIS Benchmark audit, configuration drift |
+| Compliance and Audit | ACL shadowing/overlap, CIS Benchmark audit, configuration drift, post-quantum readiness |
 | Code Generation | Jinja2 switchport template, Nornir+Netmiko scaffold, Ansible multi-vendor playbook |
 
 ## Read the safety section before pasting anything
@@ -29,7 +29,7 @@ Five categories, three prompts each.
 The pack opens with a safety section that explains the Public-safe vs Enterprise-only labeling. Short version:
 
 - **Public-safe (3 prompts):** Template logic only, no real device data goes in. Free-tier AI is fine.
-- **Enterprise-only (12 prompts):** Require pasting real configs, ACLs, hostnames, or live output. Use a paid tier with a no-training commitment (Claude Pro/Team/Max, ChatGPT Team/Enterprise, Copilot Enterprise). Never paste real device data into a tier that may train on it.
+- **Enterprise-only (13 prompts):** Require pasting real configs, ACLs, hostnames, or live output. Use a paid tier with a no-training commitment (Claude Pro/Team/Max, ChatGPT Team/Enterprise, Copilot Enterprise). Never paste real device data into a tier that may train on it.
 
 ## Vendors covered
 
