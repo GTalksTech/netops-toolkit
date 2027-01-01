@@ -29,7 +29,7 @@ Five categories, three or four prompts each.
 The pack opens with a safety section that explains the Public-safe vs Enterprise-only labeling. Short version:
 
 - **Public-safe (3 prompts):** Template logic only, no real device data goes in. Free-tier AI is fine.
-- **Enterprise-only (13 prompts):** Require pasting real configs, ACLs, hostnames, or live output. Use a paid tier with a no-training commitment (Claude Pro/Team/Max, ChatGPT Team/Enterprise, Copilot Enterprise). Never paste real device data into a tier that may train on it.
+- **Enterprise-only (13 prompts):** Require pasting real configs, ACLs, hostnames, or live output. Use a paid tier with a no-training commitment (Claude Team/Enterprise, ChatGPT Team/Enterprise, Copilot Enterprise). Never paste real device data into a tier that may train on it.
 
 ## Vendors covered
 

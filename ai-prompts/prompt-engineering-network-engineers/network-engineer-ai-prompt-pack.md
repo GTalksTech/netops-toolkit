@@ -1,8 +1,8 @@
 # The Network Engineer's AI Prompt Pack
 
-**Version 1.1**
+**Version 1.1.1**
 **Released:** 2026-05-12
-**Updated:** 2026-12-29
+**Updated:** 2027-01-01
 **Author:** Garrett Masters, G Talks Tech
 **Website:** https://gtalkstech.com
 **Mailing list:** https://join.gtalkstech.com
@@ -56,11 +56,11 @@ Every prompt in this pack carries one of two safety labels.
 For Enterprise-only prompts, use a paid tier with a no-training commitment:
 
 - ChatGPT Team or Enterprise
-- Claude Pro, Team, or Enterprise
+- Claude Team or Enterprise
 - Microsoft Copilot Enterprise (Bing/365)
 - Google Gemini for Workspace
 
-Free Gemini with a personal Google account: check current Workspace terms before relying on it. Policies shift. The general rule does not. If you are pasting a real config into a chat box, use a tier where your tenant data is contractually excluded from foundational model training.
+Free Gemini with a personal Google account: check current Workspace terms before relying on it. Policies shift. The general rule does not. Claude Pro and Max are personal plans too: whether your chats can train the model [depends on a setting in your account](https://privacy.claude.com/en/articles/10023580-is-my-data-used-for-model-training), so I don't count them here. If you are pasting a real config into a chat box, use a tier where your tenant data is contractually excluded from foundational model training.
 
 **A note on the example data in this pack.** Every example shown here is from my home lab on CML Free, with hostnames like `core-rtr-01` and IPs in `10.0.0.0/8` documentation space. The lab is public. The example data is safe to share. Your production data is not. Every Enterprise-only label means the template, when applied to your network, will need data that should never sit in a free-tier chat history.
 
@@ -1065,6 +1065,10 @@ Models trained primarily on older docs will hallucinate syntax for newly release
 ---
 
 # Changelog and Roadmap
+
+## v1.1.1 (2027-01-01)
+
+- Safety section: Claude Pro is no longer listed as a plan with a no-training commitment. On personal plans (Free, Pro and Max), that depends on a setting in your account.
 
 ## v1.1 (2026-12-29)
 
